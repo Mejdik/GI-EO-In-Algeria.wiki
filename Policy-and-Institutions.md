@@ -16,7 +16,9 @@ To date, there is no acts or policies in Algeria governing SDI or GI management 
 
 From a wider perspective, Algeria has undertaken many efforts in recent years to ramp up ICT usage in government and business. A national comprehensive strategy, named e-Algeria, was launched in 2013 in order to bridge the digital divide with advanced countries. Thirteen development axes were defined, such as accelerating the adoption of ICT in public administration and businesses, providing online services in all sectors, or expanding ubiquitous access to high-bandwidth Internet. Also, a number of policies were introduced to regulate business and social activities in the cyberspace (Ait Aba Nadine, 2019 [^aitaba]).
 
-The Act no. 09-04 of 05 August 2009 addresses prevention measures against infringements and frauds related to ICT. The Act no 15-04 of 11 February 2015 sets the generals rules about electronic signature and certification in order to protect online transactions. Finally, all the concepts, the activities and the responsibilities related to e-commerce are defined and regulated by the Act no. 18-05 of 10 May 2018.
+The Act no. 09-04 of 05 August 2009 addresses prevention measures against infringements and frauds related to ICT. The Act no 15-04 of 11 February 2015 sets the generals rules about electronic signature and certification in order to protect online transactions. Finally, all the concepts, the activities and the responsibilities related to e-commerce are defined and regulated by the Act no. 18-05 of 10 May 2018. Here is a simple footnote[^1].
+
+[^1]: My reference.
 
 [^aitaba]: Ait Aba Nadine (2019) :  État des lieux du e-commerce en Algérie, enjeux et perspectives, Thesis submitted for 
    the partial fulfillment of Master Degree in Finance and International Trade, University of Mouloud Mammeri, Tizi-Ouzou, 
