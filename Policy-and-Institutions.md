@@ -66,6 +66,12 @@ During the meeting held at [Oman in 2018](http://ggim.un.org/meetings/GGIM-commi
 
 ![eo-gi-alg-2](https://user-images.githubusercontent.com/61938896/152678198-d75c8780-87ea-4a0f-941a-12aca01456e3.png)
 
+The planned tasks up to 2025 are: (1) define each thematic layer; (2) identify the contribution of each layer for sustainable development; (3) leveraging the geoportal as an educational, awareness-rising and scientific tool in Arabic countries; (4) adding more thematic layers; (5) continuous updates to the platform.
+
+Moreover, Algeria cooperates actively with the UN Office for Outer Space Affairs ([UNOOSA](https://www.unoosa.org/)) as a Regional Support Office for North-Africa and the Sahel region is hosted at Algiers. Activities are based on UN-SPIDER which is a platform enabling the use of space-based technologies for disaster management and emergency response. 
+
+In parallel, several bilateral agreements have been signed between ASAL and space agencies of other countries, such France, Argentina, or Ukrain. Also, a number of cooperation projects on the development of geospatial data and platforms have been conducted in other sectors. For example, [a guide for building and deploying GIS for protected areas](https://www.me.gov.dz/a/?wpdmpro=guide-pour-la-mise-en-place-dun-systeme-dinformation-geographique-sig-pour-la-gestion-dune-aire-protegee-en-algerie) has been elaborated through a collaboration between the ministry of environment and renewable energies and GIZ GmbH, a company from Germany acting a service provider in the field of international cooperation for sustainable development and international education work. Another good example of international collaboration involves the National Forest Agency and the Mediterranean Observatory of Wet Areas to produce thematic maps covering [the entire 50 Ramsar sites](https://medwet.org/fr/2016/04/collaboration-algeria-mapping-monitoring-50-ramsar-sites/) (an international treaty for the conservation and sustainable use of wetlands.) in Algeria using GlobWetLand-II tool and satellite imagery from Landsat 8.
+
 ## References
 
 <a name="myfootnote1">1</a>: Ait Aba Nadine (2019), État des lieux du e-commerce en Algérie, enjeux et perspectives, Thesis submitted for the partial fulfillment of Master Degree in Finance and International Trade, University of Mouloud Mammeri, Tizi-Ouzou, Algeria. 
