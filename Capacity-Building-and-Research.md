@@ -49,7 +49,7 @@ Most papers deal with some application of remote sensing and GIS in resource and
 * Coastal areas and sea life
 * Urbanization dynamics and issues: sprawling, illegal housing, transportation 
 
-Finally, according to the [national thesis portal](https://www.pnst.cerist.dz/), 87 PhD theses related to GI/EO have been defended or are currently in progress. Note however that this number is probably underestimated as not all PhD theses have been dutifully registered on this portal.
+Finally, according to the [National Thesis Portal](https://www.pnst.cerist.dz/), 87 PhD theses related to GI/EO have been defended or are currently in progress. Note however that this number is probably underestimated as not all PhD theses have been dutifully registered on this portal.
 
 
 ## References
