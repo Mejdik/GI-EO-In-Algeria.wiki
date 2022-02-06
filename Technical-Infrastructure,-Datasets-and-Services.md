@@ -36,5 +36,14 @@ Conducting aerial photography missions for cartography is also one of the main a
 ![eo-gi-alg-6](https://user-images.githubusercontent.com/61938896/152680102-8da9b18d-84e4-4f2c-ac41-c55bee933b5e.png)
 *Scales of images captured by aerial photography*
 
+## Fundamentals Datasets
+### Base Cartography
+As with geodesic infrastructure and positioning systems, INCT is also the main national stakeholder for producing base cartography. Back in 1980, a dedicated program started to build regular topographic cartography at 1/50,000 and 1/200,000 scales to upgrade old obsolete cartography. Also, the Lambert conic projection system was abounded for the UTM system and new tiling map has been adopted. 
+From 2007, INCT started updating base maps at 1/50,000 scale with the support of satellite images and aerial photography. This a continuous and long-term task where new techniques and tools, such as StereoAnalyst, are regularly introduced.  Tools to derive 1/200 000 scale maps from 1/50 000 data were also developed using generalization techniques. 
+A wide range of topographic paper maps are currently available for sale upon a motivated request. Two scales are proposed for these: 1/50,000 for the northern part of the country and 1/200,000 for the southern part. Current limit for 1/50,000 coverage is set to the 34° parallel. Figure 6 shows the covered areas in the north. 
+INCT’s catalogue includes also a number of thematic paper maps such as city maps, road maps, geological maps, relief maps, touristic maps, educational maps or Atlases. 
+
+![eo-gi-alg-7](https://user-images.githubusercontent.com/61938896/152682729-b7d3abb6-dc56-40aa-b24f-6ab49cd4d1d5.png)
+*Grid of areas covered by 1/50,000 topographic maps at the north; each cell corresponds to 0° 15' both in longitude et latitude*
 
 
