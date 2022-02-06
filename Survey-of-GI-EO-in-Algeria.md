@@ -13,4 +13,18 @@ This report is intended to discuss and outline a number of facts and indicators 
 
 3. **Capacity Building and Research:** Algeria owns an extended academic and research network of universities, higher schools and institutes, and research centers. We summarize in this section current academic programs and vocational training offers related to GI/EO. Also, we highlight typical themes and problems in applied GI/EO sciences tackled by researchers at many laboratories and units across the country.
 
+It is important to make clear that this report is not intended to be fully comprehensive or exhaustive on any matter related to GI/EO in Algeria. Collected data are completely based on reports, presentations, press releases and articles accessible to the general public on the web. Therefore, some relevant information could be missing or partially available at the time of writing this report. If more relevant information will become available during the project’s lifetime, we expect to include it in future deliverables. Nevertheless, we do believe that this report already contains sufficient informative elements that enable the reader to get familiar with the status of GI/EO in Algeria.
+
+# EO/GI Landscape in Algeria
+## Policy and Institutions
+### Governance and Legislation
+
+The main body responsible of geographical information management in Algeria is the CNIG (National Council of Geographical Information), which is an advisory body created by virtue of the Presidential decree no 96-405 of 16 November 1996 under the authority of the ministry of defense. The CNIG has a wide range of missions, such as:
+
+* Suggesting the main foundations of the national policy of geospatial information and ensuring its effective implementation.
+* Coordinating all the activities related to geospatial data production.
+* Coordinating the acquisition and the distribution of satellite data products to national stakeholders.
+* Monitoring and assessing technological trends and technical innovations related to geospatial data production, processing, maintenance and delivery.
+* Ensuring that geospatial products comply with internationally approved standards to enable seamless exchange of data between national stakeholders (producers/users/managers). 
+
 
