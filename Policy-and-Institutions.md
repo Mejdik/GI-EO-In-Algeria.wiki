@@ -43,7 +43,7 @@ ASAL is also mandated by the Government to play a leading role in implementing t
 
 
 <p align="center">
-  <img width="560" height="350" src="https://github.com/Mejdik/GI-EO-In-Algeria/blob/main/images/eo-gi-alg-1.png">
+  <img width="560" height="350" src="https://user-images.githubusercontent.com/61938896/152677856-b14882d2-3168-4990-9f90-0861f7c383d9.png">
 </p>
 
 ## References
