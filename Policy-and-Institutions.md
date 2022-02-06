@@ -42,11 +42,10 @@ The INCT supplies GI data and services to a wide range of public and private org
 ASAL is also mandated by the Government to play a leading role in implementing the national space program (PSN), which was adopted by the government in 2006 for a period of 15 years (revised every 5 years) as a strategic framework for space activities to support sustainable development and enforce national sovereignty. PSN gave rise to 86 partnership projects between operational entities of ASAL and various national stakeholders to build decision-making tools in different areas relying on remote-sensing technologies, location and telecommunication services, and geographical information systems. Figure below represents the distribution of these projects by activity sector.
 
 
-
-
 <p align="center">
-  <img width="460" height="300" src="https://github.com/Mejdik/GI-EO-In-Algeria/blob/main/images/eo-gi-alg-1.png">
+  <img width="560" height="350" src="https://github.com/Mejdik/GI-EO-In-Algeria/blob/main/images/eo-gi-alg-1.png">
 </p>
+
 ## References
 
 <a name="myfootnote1">1</a>: Ait Aba Nadine (2019), État des lieux du e-commerce en Algérie, enjeux et perspectives, Thesis submitted for the partial fulfillment of Master Degree in Finance and International Trade, University of Mouloud Mammeri, Tizi-Ouzou, Algeria. 
