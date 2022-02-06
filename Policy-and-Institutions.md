@@ -16,8 +16,34 @@ To date, there is no acts or policies in Algeria governing SDI or GI management 
 
 From a wider perspective, Algeria has undertaken many efforts in recent years to ramp up ICT usage in government and business. A national comprehensive strategy, named e-Algeria, was launched in 2013 in order to bridge the digital divide with advanced countries. Thirteen development axes were defined, such as accelerating the adoption of ICT in public administration and businesses, providing online services in all sectors, or expanding ubiquitous access to high-bandwidth Internet. Also, a number of policies were introduced to regulate business and social activities in the cyberspace (Ait Aba Nadine, 2019 <sup>[1](#myfootnote1)</sup>).
 
-The Act no. 09-04 of 05 August 2009 addresses prevention measures against infringements and frauds related to ICT. The Act no 15-04 of 11 February 2015 sets the generals rules about electronic signature and certification in order to protect online transactions. Finally, all the concepts, the activities and the responsibilities related to e-commerce are defined and regulated by the Act no. 18-05 of 10 May 2018. Here is a simple footnote.
+The Act no. 09-04 of 05 August 2009 addresses prevention measures against infringements and frauds related to ICT. The Act no 15-04 of 11 February 2015 sets the generals rules about electronic signature and certification in order to protect online transactions. Finally, all the concepts, the activities and the responsibilities related to e-commerce are defined and regulated by the Act no. 18-05 of 10 May 2018. 
 
+## Main National GI/EO Data Producers
+### National Institute of Mapping and Remote Sensing (INCT) 
+
+Founded in 1967, the INCT is the National Mapping Agency and has from 2009 the status of an industrial and economic public company under the supervision of the ministry of defense. Its main activities include:
+* Building and maintaining geodetic, gravimetric and leveling networks over the whole territory;
+* Covering the territory with aerial photography;
+* Establishing and updating topographic maps at 1/50,000 and 1/200,000 scales and their derivatives;
+* Acquiring and maintaining satellite imagery;
+* Producing geographical databases;
+* Undertaking R&D activities in the area of geosciences;
+* Maintaining the national archive of geographical information.
+
+The INCT supplies GI data and services to a wide range of public and private organizations in different sectors such as defense, agriculture, land planning, telecommunications or energy. 
+
+### Algerian Space Agency (ASAL)
+[ASAL](https://asal.dz/) is a public national organization created in 2002 under the authority of the chief of government with representatives from 15 ministries. Its main role is to design and implement the national policy of promotion and development of space activities. The ASAL is constituted by 4 operational entities:
+* **Center of spatial techniques (CTS):** conducts research and development activities in areas related to remote sensing, satellite image processing and analysis, geodesy and terrestrial frameworks, satellite navigation, geomatics, data acquisition techniques, and GIS.
+* **Center of satellite development (CDS):** responsible of the design, development and production of space systems such as observation satellites.
+* **Center of spatial applications (CAS):** responsible of satellite exploitation for operational partnership projects leveraging remote sensing and GIS.
+* **Center of exploitation of Communications systems (CEST):** responsible of ground segments of communications, and of the marketing and distribution of derived products and services.
+
+ASAL is also mandated to play a leading role in implementing the national space program (PSN), which was adopted by the government in 2006 for a period of 15 years (revised every 5 years) as a strategic framework for space activities to support sustainable development and enforce national sovereignty. PSN gave rise to 86 partnership projects between operational entities of ASAL and various national stakeholders to build decision-making tools in different areas relying on remote-sensing technologies, location and telecommunication services, and geographical information systems. Figure below represents the distribution of these projects by activity sector.
+
+
+
+## References
 
 <a name="myfootnote1">1</a>: Ait Aba Nadine (2019), État des lieux du e-commerce en Algérie, enjeux et perspectives, Thesis submitted for the partial fulfillment of Master Degree in Finance and International Trade, University of Mouloud Mammeri, Tizi-Ouzou, Algeria. 
 
