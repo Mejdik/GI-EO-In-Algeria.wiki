@@ -57,7 +57,18 @@ INCT produces through photogrammetric surveys various types of thematic layers a
 ## Standardization and SDI Activities
 In recent years, standards have been acknowledged in Algeria as a fundamental means to sustain a larger adoption and usage of GI products. Under the authority of the ministry of industry, the IANOR (Institut Algérien de Normalisation) is the main body in Algeria responsible of developing, publishing and distributing industrial standards. It holds the secretaryship of the national council of standardization and the various affiliated technical committees. Standardization activities of geospatial data are included in the technical committee 01 responsible of essential services and norms. In parallel, the CNIG has established in 2018 a standardization committee <sup>[1](#myfootnote1)</sup> working closely with IANOR and composed of 11 representatives from geospatial data producers. 
 
-The CNIG, on behalf of Algeria is an associate member of OGC and an observatory member of the ISO/TC211 technical committee (Geographical Information/Geomatics). From 2018 to 2019, 35 ISO/TC 211 standards have been adopted as Algerian standards. 
+The CNIG, on behalf of Algeria is an associate member of OGC and an observatory member of the [ISO/TC211 technical committee](https://www.iso.org/committee/54904.html) (Geographical Information/Geomatics). From 2018 to 2019, 35 ISO/TC 211 standards have been adopted as Algerian standards.
+
+It is worth to mention that the CNIG has conducted recently a survey on the usage and adoption of standards among national stakeholders from public administration, data producers and HEI. Some results are shown below.
+
+![eo-gi-alg-9](https://user-images.githubusercontent.com/61938896/152683712-770f9fbe-a542-490b-89be-5d2f69bd05ff.png)
+*Survey on geospatial standards usage in Algeria*
+
+![eo-gi-alg-10](https://user-images.githubusercontent.com/61938896/152683767-60688d3d-d6e7-4489-854a-8e438d91b467.png)
+*Main barriers that impedes a larger adoption of GI standards*
+
+We can notice that lack of incentive policies and lack of knowledge/capacities necessary to run the standards have been identified as the main barriers. As a consequence, the CNIG launched several initiatives aiming to ensure a larger dissemination of the standards, and organized several training sessions and vulgarization events. As a first step, a unified glossary of 420 words related to GI was edited in three languages in 2019. Also, the 24th National Day on Standardization organized by IANOR was devoted in 2019 to GI standards with the participation of several key stakeholders. The CNIG is planning to edit and publish several handbooks on the required features for GI data produced in Algeria and the best practices in the management of GIS projects.
+
 
 
 
