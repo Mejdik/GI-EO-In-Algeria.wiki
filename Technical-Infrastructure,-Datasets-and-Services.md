@@ -55,9 +55,14 @@ INCT produces through photogrammetric surveys various types of thematic layers a
 *Areas with available thematic layers*
 
 ## Standardization and SDI Activities
-In recent years, standards have been acknowledged in Algeria as a fundamental means to sustain a larger adoption and usage of GI products. Under the authority of the ministry of industry, the IANOR (Institut Algérien de Normalisation) is the main body in Algeria responsible of developing, publishing and distributing industrial standards. It holds the secretaryship of the national council of standardization and the various affiliated technical committees. Standardization activities of geospatial data are included in the technical committee 01 responsible of essential services and norms. In parallel, the CNIG has established in 2018 a [standardization committee] working closely with IANOR and composed of 11 representatives from geospatial data producers (Fethi Doukha, 2020). 
+In recent years, standards have been acknowledged in Algeria as a fundamental means to sustain a larger adoption and usage of GI products. Under the authority of the ministry of industry, the IANOR (Institut Algérien de Normalisation) is the main body in Algeria responsible of developing, publishing and distributing industrial standards. It holds the secretaryship of the national council of standardization and the various affiliated technical committees. Standardization activities of geospatial data are included in the technical committee 01 responsible of essential services and norms. In parallel, the CNIG has established in 2018 a standardization committee <sup>[1](#myfootnote1)</sup> working closely with IANOR and composed of 11 representatives from geospatial data producers. 
 
 
 
 
+
+
+## References
+
+<a name="myfootnote1">1</a>: Fethi Doukha, CNIG (2020): Algerian experience in the standardization of geospatial information, seventh meeting of UN-GGIM Arab state committee, Algiers 2020.
 
