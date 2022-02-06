@@ -41,9 +41,8 @@ The INCT supplies GI data and services to a wide range of public and private org
 
 ASAL is also mandated by the Government to play a leading role in implementing the national space program (PSN), which was adopted by the government in 2006 for a period of 15 years (revised every 5 years) as a strategic framework for space activities to support sustainable development and enforce national sovereignty. PSN gave rise to 86 partnership projects between operational entities of ASAL and various national stakeholders to build decision-making tools in different areas relying on remote-sensing technologies, location and telecommunication services, and geographical information systems. Figure below represents the distribution of these projects by activity sector.
 
-<p align="center">
-  <img width="560" height="350" src="https://user-images.githubusercontent.com/61938896/152677856-b14882d2-3168-4990-9f90-0861f7c383d9.png">
-</p>
+![eo-gi-alg-1](https://user-images.githubusercontent.com/61938896/152677856-b14882d2-3168-4990-9f90-0861f7c383d9.png)
+
 
 ## International Collaboration
 Algeria is a member of UN-GGIM, The United Nations initiative on Global Geospatial Information Management, which aims to play a worldwide pivotal role in setting the agenda for the development of global geospatial information and to promote its use to address key global challenges. It provides a forum to link and coordinate among member states, and between member states and international organizations. UN-GGIM’s expert committee designed [The Integrated Geospatial Information Framework IGIF](https://ggim.un.org/meetings/GGIM-committee/8th-Session/documents/Part%201-IGIF-Overarching-Strategic-Framework-24July2018.pdf), which provides a basis and guide for developing, integrating, strengthening and maximizing geospatial information management and related resources in all countries. It assists countries in finding sustainable solutions for social, economic and environmental development.
@@ -63,9 +62,9 @@ The main ongoing tasks of the Arab States Committee are as follows:
 * Implement the requirements of the ARABREF:  a unified Arab geodetic reference.
 * Implementation of a unified geoportal for Arab countries.
 
-During the meeting held at [Oman in 2018](http://ggim.un.org/meetings/GGIM-committee/8th-Session/documents/UN-GGIM-Arab-States-8th%20Report%20-%20(with%20Annexes).pdf), WG2 agreed on a work plan to build a unified Arab Geoportal (UN-GGIM Arab States, 2018). The foreseen thematic layers were: geodetic control network, imagery, elevation, administrative boundaries, transport networks, administrative boundaries, land cover, hydrography, addresses, geographic names, land parcels and utilities. A first version of the geoportal based on open source software components, such as PostGIS and GeoServer, was put online in 2019. The [current version](http://geoportal.un-ggim-as.org/UNGGIM-AS-V4/), though still experimental, covers seven countries and includes the following 4 layers: background imagery, topography, roads and points of interest. Figure 2 provides a screenshot covering Algeria.
+During the meeting held at [Oman in 2018](http://ggim.un.org/meetings/GGIM-committee/8th-Session/documents/UN-GGIM-Arab-States-8th%20Report%20-%20(with%20Annexes).pdf), WG2 agreed on a work plan to build a unified Arab Geoportal (UN-GGIM Arab States, 2018). The foreseen thematic layers were: geodetic control network, imagery, elevation, administrative boundaries, transport networks, administrative boundaries, land cover, hydrography, addresses, geographic names, land parcels and utilities. A first version of the geoportal based on open source software components, such as PostGIS and GeoServer, was put online in 2019. The [current version](http://geoportal.un-ggim-as.org/UNGGIM-AS-V4/), though still experimental, covers seven countries and includes the following 4 layers: background imagery, topography, roads and points of interest. Figure blow provides a screenshot covering Algeria.
 
-
+![eo-gi-alg-2](https://user-images.githubusercontent.com/61938896/152678198-d75c8780-87ea-4a0f-941a-12aca01456e3.png)
 
 ## References
 
