@@ -58,4 +58,4 @@ Finally, according to the [National Thesis Portal](https://www.pnst.cerist.dz/),
 
 <a name="myfootnote2">2</a>: MericNet (2019) : [Système éducatif algérien, rapport national](http://www.meric-net.eu/files/fileusers/National%20Report%20template_MERIC-Net_Algeria.pdf)
 
-<a name="myfootnote3">3</a>: [Direction Générale de la Recherche Scientifique et du Dévelopement Technologique](http://www.dgrsdt.dz/v1/index.php)
+<a name="myfootnote3">3</a>: [Direction Générale de la Recherche Scientifique et du Développement Technologique](http://www.dgrsdt.dz/v1/index.php)
