@@ -17,7 +17,10 @@ Alsat-2 has delivered from 2010 to 2016 over 40,000 imagery products, among whic
 
 
 ![eo-gi-alg-4](https://user-images.githubusercontent.com/61938896/152679774-a189bfd8-648b-4780-a082-50a5bb0dad36.png)
-Image from Alsat2-A to estimate resource on green parcels
+*Image from Alsat2-A to estimate resource on green parcels*
 
 
-Alsat-1B was designed to provide more flexibility to coverage of Algerian territory and also any point on the globe (see Figure 4). Every point in Algeria can be covered in 29 days. Also, different levels of processing can be obtained, ranging from L0 (raw data) to L1T with precise geolocation and pansharpening.
+Alsat-1B was designed to provide more flexibility to coverage of Algerian territory and also any point on the globe. Every point in Algeria can be covered in 29 days. Also, different levels of processing can be obtained, ranging from L0 (raw data) to L1T with precise geolocation and pansharpening.
+
+![eo-gi-alg-5](https://user-images.githubusercontent.com/61938896/152679967-05e4589f-e978-451b-abbe-c3d72811d4d0.png)
+*Alsat-2B coverage in Algeria*
