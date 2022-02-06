@@ -39,7 +39,7 @@ The INCT supplies GI data and services to a wide range of public and private org
 * **Center of spatial applications (CAS):** responsible of satellite exploitation for operational partnership projects leveraging remote sensing and GIS.
 * **Center of exploitation of Communications systems (CEST):** responsible of ground segments of communications, and of the marketing and distribution of derived products and services.
 
-ASAL is also mandated to play a leading role in implementing the national space program (PSN), which was adopted by the government in 2006 for a period of 15 years (revised every 5 years) as a strategic framework for space activities to support sustainable development and enforce national sovereignty. PSN gave rise to 86 partnership projects between operational entities of ASAL and various national stakeholders to build decision-making tools in different areas relying on remote-sensing technologies, location and telecommunication services, and geographical information systems. Figure below represents the distribution of these projects by activity sector.
+ASAL is also mandated by the Government to play a leading role in implementing the national space program (PSN), which was adopted by the government in 2006 for a period of 15 years (revised every 5 years) as a strategic framework for space activities to support sustainable development and enforce national sovereignty. PSN gave rise to 86 partnership projects between operational entities of ASAL and various national stakeholders to build decision-making tools in different areas relying on remote-sensing technologies, location and telecommunication services, and geographical information systems. Figure below represents the distribution of these projects by activity sector.
 
 
 
