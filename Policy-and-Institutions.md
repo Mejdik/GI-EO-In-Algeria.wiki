@@ -43,6 +43,10 @@ ASAL is also mandated by the Government to play a leading role in implementing t
 
 
 
+
+<p align="center">
+  <img width="460" height="300" src="https://github.com/Mejdik/GI-EO-In-Algeria/blob/main/images/eo-gi-alg-1.png">
+</p>
 ## References
 
 <a name="myfootnote1">1</a>: Ait Aba Nadine (2019), État des lieux du e-commerce en Algérie, enjeux et perspectives, Thesis submitted for the partial fulfillment of Master Degree in Finance and International Trade, University of Mouloud Mammeri, Tizi-Ouzou, Algeria. 
