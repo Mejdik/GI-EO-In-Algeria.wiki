@@ -123,7 +123,31 @@ As the largest country in Africa with extremely variable geography and climate f
 Statistics brought by the DGF are fed to a GIS dedicated to wildfire prevention and response. The system is depicted in the following figure where various statistical and meteorological data are combined to derive a risk index for the region of Médéa ranging from low to high.
 
 ![eo-gi-alg-15](https://user-images.githubusercontent.com/61938896/152684673-4aa6817f-560f-4a74-a99e-72c65ec664ca.png)
-*Derivation of wildfire’s risk indices from statistical and weather forecast maps ([ASAL](https://asal.dz/?page_id=1255)*
+*Derivation of wildfire’s risk indices from statistical and weather forecast maps ([ASAL](https://asal.dz/?page_id=1255))*
+
+Moreover, several parts of Algeria are regularly a target of devastating flooding, which frequently result from overflows of major rivers on agricultural plains. Satellite imagery is extensively used to identify flood zones and apply efficient prevention measures. Figure below shows satellite images before and after a flooding event in the region of Aflou (Wilaya of Laghouat) where flood traces were identified on agricultural plots.
+
+![eo-gi-alg-16](https://user-images.githubusercontent.com/61938896/152684677-28b0f37c-9d6b-4808-8f58-fa2b379898c6.png)
+*Flooding damages on agricultural lands in the region of Aflou ([ASAL](https://asal.dz/?page_id=1225))*
+
+Desertification is also a major threat to agriculture and food security in Algeria. A national map of desertification vulnerability was elaborated by CTS (ASAL) and the National Agency of Forest. Study area covers over 27 millions hectares in 12 Wilayas of the central steppe. Various types of base maps, climate data and satellite images were used to produce 1/200,000 land occupation, morphopedological, and silting maps. As shown in the Figure below, a vulnerability level was derived where hot colors correspond to more vulnerable areas.
+
+![eo-gi-alg-17](https://user-images.githubusercontent.com/61938896/152684993-ea225e0e-97d3-4f85-a6d7-b8ce7ccb6820.png)
+*Map of vulnerability level of desertification in the Wilaya of Tebessa ([ASAL](https://asal.dz/?page_id=1219))*
+
+## Urban planning and infrastructure
+In recent years, a number of GIS projects were undertaken to tackle issues related to urban planning and infrastructure development. The Ministry of Housing and Urbanism started in 2010 a large initiative to develop a GIS dedicated to the supervision of housing programs and urban planning instruments. The project was extended to 18 wilayas in 2011 after the system was successfully deployed on 12 wilayas in the first phase. Other projects executed by ASAL targeted specifically the issues of precarious and illegal housing in various parts the country. As shown in the figure below, a dedicated GIS gives precise counting and monitoring using satellite imagery. 
+
+![eo-gi-alg-18](https://user-images.githubusercontent.com/61938896/152685096-8a00e1ff-0b16-4277-ae56-983a4ad8f4cc.png)
+*GIS for monitoring extensions of urban areas ([ASAL](https://asal.dz/?page_id=1195))*
+
+Finally, an ongoing collaboration between SONATRACH, the national oil company, and ASAL resulted in various outputs, such as: 
+* A dedicated geodesic network based on GNSS. 
+* A GIS supporting the control and management of oil and environmental facilities in the industrial park of Arzew, wilaya of Oran.
+* 3D plans using the terrestrial lasergrammetry technique, 1/5000 maps and DEMs of the oil field of Bir-Sebaa, wilaya of Ouargla. 
+
+![eo-gi-alg-19](https://user-images.githubusercontent.com/61938896/152685099-dca62a59-b49c-4e0c-8072-8e3430c0012a.png)
+*Oil Facilities at the port of Arzew ([ASAL](https://asal.dz/?page_id=56))
 
 
 ## References
