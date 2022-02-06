@@ -1,0 +1,12 @@
+## EO/GI Education in Academia
+Algeria has consolidated from 1962 an extended academic network with 106 institutions spread over the entire 48 wilayas of the territory. This network is formed by 50 plain universities, 13 university centers and 20 national schools and institutes <sup>[1](#myfootnote1)</sup>.  Note that university centers, which constitute one of the particularities of academia in Algeria, are institutions that deliver graduation diplomas under the supervision of a plain university, and typically become full universities after some years of existence. National schools and institutes deliver Engineer degrees in specific application domains. In 2017/2018, total number of registered students exceeded 1,700,000, where around 62% are female students (Meric-Net, 2019).
+
+Starting from 2004, deep reforms on the educational system have been conducted in order to embrace the LMD architecture and follow the norms and principles of Bologna process. The current system in very similar to the one in Europe: License (Bachelor) degrees are delivered after 3 years of study and 180 earned credits (ECTS); Master degrees are delivered after 2 years of study and 120 credits. From its inception, the LMD system enabled a much more convenient environment for innovation and diversity in studied programs. Currently, more than 690 and 1700 different License and Master curricula are proposed, respectively. Also, a growing number of professional Licenses and Masters curricula are available to students. Each year, about 20,000 students benefit from different international mobility programs (less than 2% of total students) (ESAGOV, 2020).
+
+With respect to education in GI/EO, a large number of universities, in particular Earth Science Faculties, provide a number of related courses, such as GIS, data models or image processing. However, our searches on the web indicates that only a few curricula are totally devoted to geomatics or geoinformatics, and earth observation. Table 2 summarizes some curricula. Note that this list does not include necessarily all the relevant curricula as it is based only on the material available on institutions’ websites. 
+
+## References
+
+<a name="myfootnote1">1</a>: ESAGOV (2020) : [L’Enseignement Supérieur Algérien à l’heure de la Gouvernance Universitaire, final report](https://esagovproject.eu/wp-content/uploads/2020/07/ESAGOV_Rapport_WP1.pdf)
+
+
