@@ -8,7 +8,7 @@ With respect to education in GI/EO, a large number of universities, in particula
 
 | Institution/Faculty | Degree | Curriculum |
 | ---- | ------ | ----- |
-| CTS/ASAL|  Engineer Polyvalent with various design, execution and supervision skills in cartography, geodesy, photogrammetry, cadaster |
+| CTS/ASAL|  Engineer | Polyvalent with various design, execution and supervision skills in cartography, geodesy, photogrammetry, cadaster |
 | CTS/ASAL | Higher Technician | Polyvalent with ability to execute various tasks in cartography, geodesy, photogrammetry, cadaster |
 | University of Setif 1, Institute of Architecture and Earth Sciences | Master |Geomatics for architecture and urban planning |
 | USTHB, Faculty of Earth Sciences and Land Management | Master |Geomatics |
@@ -18,7 +18,18 @@ With respect to education in GI/EO, a large number of universities, in particula
 | University of Tlemcen, Faculty of Earth Sciences and Geography | Licence | Geomatics for Urban Planning and Environment|
 | University of Oran 2, Faculty of Earth Sciences and Geography | Master | Geomatics |
 
+*List of Curricula in Geoinformatics/Geomatics in Algeria*
+
+## Vocational Education and Training
+The main supplier of training courses in GI/EO for professionals is CTS which provide annually a number of “à la carte” training sessions, generally tailored to the requirements of a specific development project. In general, the delivered content shows how geospatial data could be used effectively to make decisions and ultimately make partners self-autonomous in running the developed products. Most taught modules are related to GIS, remote detection, geodesy, and any required business application. Training duration ranges from 30 to 90 hours for a group of 5 to 20 persons. Examples of partner organizations: COSIDER (public works company), SONATRACH, National Order of Land Surveyors, Law enforcement and various ministries. In addition to these short-term trainings, CTS proposes an eleven-month postgraduate degree (DPGS) with 4 options: geomatics, geodesy, remote sensing, spatial instrumentations.
+
+The National Higher School of Hydraulics offer among other things short-term training in GIS. Main clients are managers and technicians in water management, public works and agriculture.
+
+Besides public institutes, there exist a number of private institutes that provide training sessions in Geomatics and GIS. InfoCarto is a consulting company based in Oran which provides training sessions of one to three days on GIS concepts and software products, such as QGIS, GeoServer, Postgres SQL or OpenStreetMap. Recently, it launched a new curriculum on geomatics composed from 11 modules to be taught in 287 hours. Most trainees come from the field of water supply and management. Geospatial and Scientific Solutions is another institute based in Oran that offers training sessions on ArcGIS. 
  
+## Research and Development
+Scientific research in Algeria is structured into 7 large domains (e.g., life sciences, engineering, humanities and arts), 25 domains, 228 subdomains <sup>[3](#myfootnote3)</sup>.. Among the subdomains related to EO/GI, let us cite: remote sensing, computer science and information systems, earth sciences. Note that geomatics in not considered as a standalone subdomain. A total of 1471 research laboratories are affiliated to universities or higher institutes, where PhD students represent around 35% of total staff. Also, Algeria has a total of 23 research centers working on specific disciplines.
+
 
 ## References
 
@@ -26,3 +37,4 @@ With respect to education in GI/EO, a large number of universities, in particula
 
 <a name="myfootnote2">2</a>: MericNet (2019) : [Système éducatif algérien, rapport national](http://www.meric-net.eu/files/fileusers/National%20Report%20template_MERIC-Net_Algeria.pdf)
 
+<a name="myfootnote3">3</a>: [Direction Générale de la Recherche Scientifique et du Dévelopement Technologique](http://www.dgrsdt.dz/v1/index.php)
