@@ -95,6 +95,15 @@ Source of data are land registries, aerial photography from INCT and GPS surveys
 
 A [web portal](https://www.an-cadastre.dz/wathikacad/WathikaCad.php) to download official documents from the cadastral geospatial database was launched on January 2020. Current users are land experts, notaries and government property agencies. About 70,000 documents have been downloaded within the first month of service. Upon signatures of required legal agreements, access to the portal will be extended to other type of users, such as agricultural agencies and forestry services.
 
+## Management of natural resources
+
+We report here a number of pilot projects developing GI-based systems in the area of natural resource monitoring and exploitation across the country. PAGPA, one of 86 projects adopted in the PSN, is a project promoted by the ministry of fisheries. It brings together two data-producing agencies, INCT and ASAL, and the National Center for Research and Development of Fishing and Aquaculture. The main objective is to set up a unified framework of effective management of Algerian fisheries and to achieve sustainable exploitation of halieutic resources. For this purpose, a dedicated GIS was developed covering the 14 coastal Wilayas (i.e., Counties) starting with 6 pilots areas: Alger, Tipaza, Tlemcen, Mostaganem, Tizi-Ouzou, Skikda.  
+
+![eo-gi-alg-12](https://user-images.githubusercontent.com/61938896/152684402-a62dc236-5354-4a75-bbcf-5d081f4f7e7d.png)
+*Coverage zones for GIS for fisheries [source: https://asal.dz/?page_id=1023]*
+
+
+Data from various sources have been used: topographic maps, digital elevation models, aerial photography, satellite orthoimages, trawling maps, hydrological profiles, and various sensors. The surface covered initially exceeds 50,000 square kilometers.
 
 
 
