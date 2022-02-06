@@ -147,7 +147,7 @@ Finally, an ongoing collaboration between SONATRACH, the national oil company, a
 * 3D plans using the terrestrial lasergrammetry technique, 1/5000 maps and DEMs of the oil field of Bir-Sebaa, wilaya of Ouargla. 
 
 ![eo-gi-alg-19](https://user-images.githubusercontent.com/61938896/152685099-dca62a59-b49c-4e0c-8072-8e3430c0012a.png)
-*Oil Facilities at the port of Arzew ([ASAL](https://asal.dz/?page_id=56))
+*Oil Facilities at the port of Arzew ([ASAL](https://asal.dz/?page_id=56))*
 
 
 ## References
