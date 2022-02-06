@@ -39,11 +39,25 @@ Conducting aerial photography missions for cartography is also one of the main a
 ## Fundamentals Datasets
 ### Base Cartography
 As with geodesic infrastructure and positioning systems, INCT is also the main national stakeholder for producing base cartography. Back in 1980, a dedicated program started to build regular topographic cartography at 1/50,000 and 1/200,000 scales to upgrade old obsolete cartography. Also, the Lambert conic projection system was abounded for the UTM system and new tiling map has been adopted. 
+
 From 2007, INCT started updating base maps at 1/50,000 scale with the support of satellite images and aerial photography. This a continuous and long-term task where new techniques and tools, such as StereoAnalyst, are regularly introduced.  Tools to derive 1/200 000 scale maps from 1/50 000 data were also developed using generalization techniques. 
+
 A wide range of topographic paper maps are currently available for sale upon a motivated request. Two scales are proposed for these: 1/50,000 for the northern part of the country and 1/200,000 for the southern part. Current limit for 1/50,000 coverage is set to the 34° parallel. Figure 6 shows the covered areas in the north. 
 INCT’s catalogue includes also a number of thematic paper maps such as city maps, road maps, geological maps, relief maps, touristic maps, educational maps or Atlases. 
 
 ![eo-gi-alg-7](https://user-images.githubusercontent.com/61938896/152682729-b7d3abb6-dc56-40aa-b24f-6ab49cd4d1d5.png)
 *Grid of areas covered by 1/50,000 topographic maps at the north; each cell corresponds to 0° 15' both in longitude et latitude*
+
+### Digital Data 
+INCT produces through photogrammetric surveys various types of thematic layers at 1/50,000 in vector format (e.g., Shapefiles, DXF) ready to use in GIS software. For example, topographic databases include 10 layers among which are hydrology, planimetry, orography, communication roads or and vegetation. Other databases have been digitized at three scales (1/200,000, 1/500,000, 1/1,000,000 ) from old paper maps providing thematic layers such as infrastructure networks, constructions, POIs, or altimetry. Maps in raster format is also proposed at different scales. 
+
+![eo-gi-alg-8](https://user-images.githubusercontent.com/61938896/152682788-6dc5f23f-0259-4e4b-8c82-1efdfde8d1dc.png)
+*Areas with available thematic layers*
+
+## Standardization and SDI Activities
+In recent years, standards have been acknowledged in Algeria as a fundamental means to sustain a larger adoption and usage of GI products. Under the authority of the ministry of industry, the IANOR (Institut Algérien de Normalisation) is the main body in Algeria responsible of developing, publishing and distributing industrial standards. It holds the secretaryship of the national council of standardization and the various affiliated technical committees. Standardization activities of geospatial data are included in the technical committee 01 responsible of essential services and norms. In parallel, the CNIG has established in 2018 a [standardization committee] working closely with IANOR and composed of 11 representatives from geospatial data producers (Fethi Doukha, 2020). 
+
+
+
 
 
