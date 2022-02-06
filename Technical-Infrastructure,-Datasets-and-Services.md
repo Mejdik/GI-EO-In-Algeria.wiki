@@ -69,7 +69,27 @@ It is worth to mention that the CNIG has conducted recently a survey on the usag
 
 We can notice that lack of incentive policies and lack of knowledge/capacities necessary to run the standards have been identified as the main barriers. As a consequence, the CNIG launched several initiatives aiming to ensure a larger dissemination of the standards, and organized several training sessions and vulgarization events. As a first step, a unified glossary of 420 words related to GI was edited in three languages in 2019. Also, the 24th National Day on Standardization organized by IANOR was devoted in 2019 to GI standards with the participation of several key stakeholders. The CNIG is planning to edit and publish several handbooks on the required features for GI data produced in Algeria and the best practices in the management of GIS projects.
 
+The design and development of a national SDI in Algeria, named INDG (*National Infrastructure of Geographic Data*) is still in its early phases as the preparatory tasks started in 2019. The project is coordinated by the CNIG and includes the main national stakeholders from data producers (INCT, ASAL, Cadaster, National Order of Land Surveyors) and principal data users across several ministries. The thematic layers that will be part of the INDG are expected to be the following:
+* Layer 1 : Topography
+* Layer 2 :  Cadaster
+* Layer 3 : Orthoimagery
+* Layer 4:  Urban areas
+* Layer 5:  Coasts
+* Layer 6:  Water resources
+* Layer 7:  Land use
 
+The first component of the INDG to be deployed gradually from 2021 is the National Referential of Addresses. Besides the stakeholders cited above, other contributors are the [Ministry of Interior](https://www.interieur.gov.dz/index.php/fr/), [Ministry of Posts and Telecommunications](https://www.mpt.gov.dz/en) and URBANIS (Agency for Urbanism and Land Management of Algiers).
+
+## EO/GI Services and Projects 
+
+A number of projects on applications of EO and GI technologies for better management and timely supervision of natural resources or development programs have been undertaken in recent years in Algeria. Typically, they leverage public-public partnerships between data-producers, such as ASAL or INCT, on one side and different client organizations on the other. We discuss in the following the most prominent projects reported in public web resources, classified by activity sector. 
+
+### Cadaster
+[The National Cadaster Agency](https://www.an-cadastre.dz/) (ANC), under the authority of the Ministry of Finance, has conducted in recent years an ambitious project to build a nation-wide geospatial database of land ownership<sup>[2](#myfootnote2)</sup> . The developed GIS combines spatial features with ownership data at large scales ranging from 1/250 to 1/5000. The covered area is around 228,000 km2 (about 10% of the territory), which is quite substantial given that over 80% of the territory of Algeria is desert. The numbers of registered parcels and owners are 5,008,613 and 3,957,462, respectively. The main objective of this system is to offer timely and automated web delivery of highly-accurate cadastral documents to relevant authorized public and private parties for better management of lands and tenure issues. Figure 9 gives a screenshot of the system’s interface with property limits in red and construction limits in cyan.
+
+Source of data are land registries, aerial photography from INCT and GPS surveys on the ground. Feature coordinates are compliant with the ISO 6709 standard (adopted in Algeria as NA 18257). Combination of legal and geospatial data are then carefully reviewed and corrected at local antennas. Note that the conceptual model of the system is compliant with the ISO 19152 standard (adopted in Algeria as NA 18275 on land administration, which specifies the rights, responsibilities and restrictions related to land (or water), and the corresponding geospatial components.
+
+A web portal to download official documents (https://www.an-cadastre.dz/wathikacad/WathikaCad.php) from the cadastral geospatial database was launched on January 2020. Current users are land experts, notaries and government property agencies. About 70,000 documents have been downloaded within the first month of service. Upon signatures of required legal agreements, access to the portal will be extended to other type of users, such as agricultural agencies and forestry services.
 
 
 
@@ -77,4 +97,5 @@ We can notice that lack of incentive policies and lack of knowledge/capacities n
 ## References
 
 <a name="myfootnote1">1</a>: Fethi Doukha, CNIG (2020): Algerian experience in the standardization of geospatial information, seventh meeting of UN-GGIM Arab state committee, Algiers 2020.
+<a name="myfootnote2">2</a>: ANC (2020): National Agency of Cadaster, Management of large-scale geographic information, seventh meeting of UN-GGIM Arab state committee, Algiers 2020. [in Arabic]
 
