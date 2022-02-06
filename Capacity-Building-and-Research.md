@@ -9,5 +9,5 @@ With respect to education in GI/EO, a large number of universities, in particula
 
 <a name="myfootnote1">1</a>: ESAGOV (2020) : [L’Enseignement Supérieur Algérien à l’heure de la Gouvernance Universitaire, final report](https://esagovproject.eu/wp-content/uploads/2020/07/ESAGOV_Rapport_WP1.pdf)
 
-<a name="myfootnote2">2</a>: MericNet (2019) : [Système éducatif algérien, rapport national](http://www.mericnet.eu/files/fileusers/National_Report_template_MERIC-Net_Algeria.pdf)
+<a name="myfootnote2">2</a>: MericNet (2019) : [Système éducatif algérien, rapport national](http://www.meric-net.eu/files/fileusers/National%20Report%20template_MERIC-Net_Algeria.pdf)
 
