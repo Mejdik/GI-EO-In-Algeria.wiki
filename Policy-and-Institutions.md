@@ -1,4 +1,4 @@
-# Governance and Legislation
+## Governance and Legislation
 
 The main body responsible of geographical information management in Algeria is the CNIG (National Council of Geographical Information), which is an advisory body created by virtue of the Presidential decree no 96-405 of 16 November 1996 under the authority of the ministry of defense. The CNIG has a wide range of missions, such as:
 
