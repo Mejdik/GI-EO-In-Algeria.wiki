@@ -12,7 +12,7 @@ Currently, ASAL is operating 3 observation satellites at low altitude, namely Al
 
 Alsat-2 has delivered from 2010 to 2016 over 40,000 imagery products, among which 75% cover areas inside the territory. Figures below shows two examples of images captured by this satellite. 
 
-![eo-gi-alg-3](https://user-images.githubusercontent.com/61938896/152679768-85e1fa9a-a4ff-4331-9e90-e7554595497a.png)
+![eo-gi-alg-3](https://user-images.githubusercontent.com/61938896/152679768-85e1fa9a-a4ff-4331-9e90-e7554595497a.png "Image from Alsat-2A to show impact of wildfires")
 Image from Alsat-2A to show impact of wildfires
 
 ![eo-gi-alg-4](https://user-images.githubusercontent.com/61938896/152679774-a189bfd8-648b-4780-a082-50a5bb0dad36.png)
