@@ -28,7 +28,28 @@ The National Higher School of Hydraulics offer among other things short-term tra
 Besides public institutes, there exist a number of private institutes that provide training sessions in Geomatics and GIS. InfoCarto is a consulting company based in Oran which provides training sessions of one to three days on GIS concepts and software products, such as QGIS, GeoServer, Postgres SQL or OpenStreetMap. Recently, it launched a new curriculum on geomatics composed from 11 modules to be taught in 287 hours. Most trainees come from the field of water supply and management. Geospatial and Scientific Solutions is another institute based in Oran that offers training sessions on ArcGIS. 
  
 ## Research and Development
-Scientific research in Algeria is structured into 7 large domains (e.g., life sciences, engineering, humanities and arts), 25 domains, 228 subdomains <sup>[3](#myfootnote3)</sup>.. Among the subdomains related to EO/GI, let us cite: remote sensing, computer science and information systems, earth sciences. Note that geomatics in not considered as a standalone subdomain. A total of 1471 research laboratories are affiliated to universities or higher institutes, where PhD students represent around 35% of total staff. Also, Algeria has a total of 23 research centers working on specific disciplines.
+Scientific research in Algeria is structured into 7 large domains (e.g., life sciences, engineering, humanities and arts), 25 domains, 228 subdomains <sup>[3](#myfootnote3)</sup>. Among the subdomains related to EO/GI, let us cite: remote sensing, computer science and information systems, earth sciences. Note that geomatics in not considered as a standalone subdomain. A total of 1471 research laboratories are affiliated to universities or higher institutes, where PhD students represent around 35% of total staff. Also, Algeria has a total of 23 research centers working on specific disciplines.
+
+By doing some search on Google Scholar, we found that 8 research centers and 50 research laboratories have authored journal or conference papers in GI/EO-related topics during the last decade. Keywords used for search were: Algeria, GIS, remote sensing, satellite images. These entities can be categorized into the following disciplines starting from the most productive ones: 
+
+1. Environment, Natural Resources and Sustainable Development
+2. Geology/Geophysics/Geodynamics
+3. Biosciences 
+4. Land Management and Urban Planning
+5. Computer Science and Telecommunications
+6. Agriculture
+
+Most papers deal with some application of remote sensing and GIS in resource and environment monitoring in Algeria. Below are the most studied topics:
+* Soil monitoring and change detection (e.g., salinity, humidity, aridity)
+* Availability of natural resources (e.g., hydrology, groundwater, iron)
+* Renewable energies: high-potential solar areas 
+* Agriculture and vegetation monitoring
+* Mapping and evaluation of risk areas (e.g., wildfires, landslides floods, desertification)
+* Pollution impact
+* Coastal areas and sea life
+* Urbanization dynamics and issues: sprawling, illegal housing, transportation 
+
+Finally, according to the [national thesis portal](https://www.pnst.cerist.dz/), 87 PhD theses related to GI/EO have been defended or are currently in progress. Note however that this number is probably underestimated as not all PhD theses have been dutifully registered on this portal.
 
 
 ## References
