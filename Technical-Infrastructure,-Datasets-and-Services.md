@@ -10,3 +10,13 @@ Currently, ASAL is operating 3 observation satellites at low altitude, namely Al
 | Alsat-2A/ Alsat-2B | 2010/2016 | Sun-synchronous | 2.5m panchromatic and 10m multispectral | RGB and Infrared |17.5 km | 3 days | 2 with 17 km overlapping |
 | Alsat-1B | 2016 | Sun-synchronous, altitude 670km | 24m spectral and 12m panchromatic | RG and Infrared | 140 km | - | - |
 
+Alsat-2 has delivered from 2010 to 2016 over 40,000 imagery products, among which 75% cover areas inside the territory. Figures below shows two examples of images captured by this satellite. 
+
+![eo-gi-alg-3](https://user-images.githubusercontent.com/61938896/152679768-85e1fa9a-a4ff-4331-9e90-e7554595497a.png)
+Image from Alsat-2A to show impact of wildfires
+
+![eo-gi-alg-4](https://user-images.githubusercontent.com/61938896/152679774-a189bfd8-648b-4780-a082-50a5bb0dad36.png)
+Image from Alsat2-A to estimate resource on green parcels
+
+
+Alsat-1B was designed to provide more flexibility to coverage of Algerian territory and also any point on the globe (see Figure 4). Every point in Algeria can be covered in 29 days. Also, different levels of processing can be obtained, ranging from L0 (raw data) to L1T with precise geolocation and pansharpening.
