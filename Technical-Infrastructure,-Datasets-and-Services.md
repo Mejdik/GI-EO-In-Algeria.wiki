@@ -88,8 +88,7 @@ A number of projects on applications of EO and GI technologies for better manage
 [The National Cadaster Agency](https://www.an-cadastre.dz/) (ANC), under the authority of the Ministry of Finance, has conducted in recent years an ambitious project to build a nation-wide geospatial database of land ownership<sup>[2](#myfootnote2)</sup> . The developed GIS combines spatial features with ownership data at large scales ranging from 1/250 to 1/5000. The covered area is around 228,000 km2 (about 10% of the territory), which is quite substantial given that over 80% of the territory of Algeria is desert. The numbers of registered parcels and owners are 5,008,613 and 3,957,462, respectively. The main objective of this system is to offer timely and automated web delivery of highly-accurate cadastral documents to relevant authorized public and private parties for better management of lands and tenure issues.  
 
 ![eo-gi-alg-11](https://user-images.githubusercontent.com/61938896/152684175-a290669b-1d11-49b5-aedc-535c34bc5c64.png)
-*Screenshot of the Cadaster GIS with property limits in red and construction limits in cyan.
-
+*Screenshot of the Cadaster GIS with property limits in red and construction limits in cyan*
 
 Source of data are land registries, aerial photography from INCT and GPS surveys on the ground. Feature coordinates are compliant with the [ISO 6709 standard](https://www.iso.org/standard/39242.html) (adopted in Algeria as NA 18257). Combination of legal and geospatial data are then carefully reviewed and corrected at local antennas. Note that the conceptual model of the system is compliant with the [ISO 19152 standard](https://www.iso.org/standard/51206.html) (adopted in Algeria as NA 18275 on land administration, which specifies the rights, responsibilities and restrictions related to land (or water), and the corresponding geospatial components.
 
@@ -100,11 +99,31 @@ A [web portal](https://www.an-cadastre.dz/wathikacad/WathikaCad.php) to download
 We report here a number of pilot projects developing GI-based systems in the area of natural resource monitoring and exploitation across the country. PAGPA, one of 86 projects adopted in the PSN, is a project promoted by the ministry of fisheries. It brings together two data-producing agencies, INCT and ASAL, and the National Center for Research and Development of Fishing and Aquaculture. The main objective is to set up a unified framework of effective management of Algerian fisheries and to achieve sustainable exploitation of halieutic resources. For this purpose, a dedicated GIS was developed covering the 14 coastal Wilayas (i.e., Counties) starting with 6 pilots areas: Alger, Tipaza, Tlemcen, Mostaganem, Tizi-Ouzou, Skikda.  
 
 ![eo-gi-alg-12](https://user-images.githubusercontent.com/61938896/152684402-a62dc236-5354-4a75-bbcf-5d081f4f7e7d.png)
-*Coverage zones for GIS for fisheries [source: https://asal.dz/?page_id=1023]*
+*Coverage zones of GIS for fisheries ([ASAL](https://asal.dz/?page_id=1023))*
 
 
 Data from various sources have been used: topographic maps, digital elevation models, aerial photography, satellite orthoimages, trawling maps, hydrological profiles, and various sensors. The surface covered initially exceeds 50,000 square kilometers.
 
+Another project worth mentioning aimed to study the potential of solar energy across the country. Started in 2013, it involved the ministry of energy and ASAL, and achieved two objectives: (i) development of an Algerian atlas of solar potential by scaling up the deployed radiometric network; (ii) identification of high-potential areas for the deployment of solar stations using satellite imagery and meteorological data over 10 years.
+
+![eo-gi-alg-13](https://user-images.githubusercontent.com/61938896/152684555-e58dca84-0fc3-44d3-ad19-80b479f5fdcc.png)
+*Atlas of solar energy ([ASAL](https://asal.dz/?page_id=1015))*
+
+Exploiting EO technologies to promote agriculture in Sahara was also the purpose of a project conducted in 2013 involving the CDARS (Office for Development of Agriculture in Saharan Regions) and ASAL. The studied area was the Wilaya of El Oued where the following objectives were targeted: the recovery of the palm grove and extension of the oasis ecosystem; agro-pastoral development of surrounding zones.
+
+A last project to mention in this category is related to the hydrological exploration in the basin of Tindouf by analysis and interpretation of optical and radar data. The project involving the ANRH (National Agency of Hydrological Resources) and ASAL was devoted to identify areas with large reservoirs of underground water. The fusion between optical and data images enabled the mapping of lineaments associated to rock fractures, which correspond frequently to high-potential hydrological areas. These data was further combined with a drilling database to classify individual zones as good, average or poor in terms of water capacity. 
+
+#Disaster management and risk reduction
+
+As the largest country in Africa with extremely variable geography and climate from the north to the south, Algeria is exposed to many natural risks, such as flooding, wildfires, earthquakes or desertification. Hence, natural disaster prevention and response was early identified as a top national priority where GI/EO technologies should provide a critical support. In the context of global warming, wildfires, as a seasonal phenomenon in the north of country with majors impacts on development and biodiversity, was the subject of many GI projects. In particular, a long-term ongoing collaboration between ASAL and the DGF (National Agency of Forests) is intended to closely monitor and delimit forest areas traversed by fire using Alsat’s high resolution imagery. 
+
+![eo-gi-alg-14](https://user-images.githubusercontent.com/61938896/152684670-6c181444-8f5c-41ac-a059-1a9f18edd241.png)
+*Weekly evolution of the affected areas in the region of Sebt (north-east of the country) in summer 2014 (from [Alsat-2A](https://asal.dz/?page_id=1255))*
+
+Statistics brought by the DGF are fed to a GIS dedicated to wildfire prevention and response. The system is depicted in the following figure where various statistical and meteorological data are combined to derive a risk index for the region of Médéa ranging from low to high.
+
+![eo-gi-alg-15](https://user-images.githubusercontent.com/61938896/152684673-4aa6817f-560f-4a74-a99e-72c65ec664ca.png)
+*Derivation of wildfire’s risk indices from statistical and weather forecast maps ([ASAL](https://asal.dz/?page_id=1255)*
 
 
 ## References
